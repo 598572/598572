@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="380" viewBox="0 0 1200 380"
+     role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">蝎子莱莱爱打怪 · 个人技术主页</title>
+  <desc id="hero-desc">9 年资深开发、清华大学出版社签约作者，手绘钢笔淡彩风主页头图，聚焦 AI 软件工程提效、多 Agent 研发流与分布式 IM（OkIM / xzll-allin-ai）。</desc>
+
+  <defs>
+    <linearGradient id="top-stroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B83B1E"/>
+      <stop offset="50%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Warm archival paper canvas -->
+  <rect x="0" y="0" width="1200" height="380" rx="22" fill="#F9F6EE"/>
+  <rect x="1" y="1" width="1198" height="378" rx="21" fill="none" stroke="#E5DDD0" stroke-width="2"/>
+  <rect x="14" y="14" width="1172" height="352" rx="14" fill="none" stroke="#EDE6DA" stroke-width="1"/>
+
+
+  <!-- Left Editorial Typography Block -->
+  <g id="title-block" transform="translate(56 54)">
+    <!-- Traditional author seal + credential eyebrow -->
+    <rect x="0" y="0" width="32" height="32" rx="6" fill="#B83B1E"/>
+    <text x="16" y="23" text-anchor="middle" font-family="'Songti SC', 'STSong', Georgia, serif"
+          font-size="19" font-weight="700" fill="#FAF7F2">蝎</text>
+    <text x="44" y="23" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif"
+          font-size="19" font-weight="600" fill="#57534E" letter-spacing="0.4">9 年资深开发 · 清华大学出版社签约作者</text>
+
+    <!-- Main Brand Display Name -->
+    <text x="0" y="110" font-family="'Songti SC', 'PingFang SC', -apple-system, sans-serif"
+          font-size="60" font-weight="800" fill="#1C1917" letter-spacing="2">蝎子莱莱爱打怪</text>
+
+    <!-- Value Focus Line -->
+    <text x="0" y="156" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif"
+          font-size="22" font-weight="500" fill="#44403C">AI 软件工程提效 · 多 Agent 研发流 · 分布式 IM 架构</text>
+
+    <!-- Hairline ink divider -->
+    <line x1="0" y1="184" x2="615" y2="184" stroke="#E2D9CB" stroke-width="1.5"/>
+
+    <!-- Minimalist 3-Metric Proof Strip (zero noisy chrome) -->
+    <g transform="translate(0 206)">
+      <!-- Proof 1 -->
+      <text x="0" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+            font-size="14" font-weight="700" fill="#B83B1E" letter-spacing="0.8">BOOK · 清华社</text>
+      <text x="0" y="45" font-family="-apple-system, 'PingFang SC', sans-serif"
+            font-size="19" font-weight="700" fill="#1C1917">29.6 万字即将上市</text>
+
+      <line x1="196" y1="4" x2="196" y2="50" stroke="#E2D9CB" stroke-width="1.2"/>
+
+      <!-- Proof 2 -->
+      <text x="218" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+            font-size="14" font-weight="700" fill="#0F766E" letter-spacing="0.8">OkIM · 分布式 IM</text>
+      <text x="218" y="45" font-family="-apple-system, 'PingFang SC', sans-serif"
+            font-size="19" font-weight="700" fill="#1C1917">15 万长连接压测</text>
+
+      <line x1="408" y1="4" x2="408" y2="50" stroke="#E2D9CB" stroke-width="1.2"/>
+
+      <!-- Proof 3 -->
+      <text x="430" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+            font-size="14" font-weight="700" fill="#B45309" letter-spacing="0.8">xzll-allin-ai</text>
+      <text x="430" y="45" font-family="-apple-system, 'PingFang SC', sans-serif"
+            font-size="19" font-weight="700" fill="#1C1917">80+ 篇实战指南</text>
+    </g>
+
+    <!-- Quiet signature line -->
+    <circle cx="6" cy="284" r="4" fill="#0F766E"/>
+    <text x="20" y="290" font-family="-apple-system, 'PingFang SC', sans-serif"
+          font-size="17" font-weight="600" fill="#0F766E">知识星球主理人 · 只写跑通过的实战与真思考</text>
+  </g>
+
+  <!-- Reserved Subject Frame on Right: x=685..1165, y=28..354 -->
+  <g id="subject-slot" transform="translate(690 26)"></g>
+</svg>

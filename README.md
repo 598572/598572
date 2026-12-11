@@ -1,27 +1,27 @@
 <p align="center">
   <a href="https://t.zsxq.com/Vvopc">
-    <img src="./assets/hero-banner.svg" alt="蝎子莱莱爱打怪 · 9 年资深开发 · 清华大学出版社签约作者" width="100%" />
+    <img src="./assets/readme/hero.png" alt="蝎子莱莱爱打怪 · 9 年资深开发 · 清华大学出版社签约作者（手绘淡彩主页头图）" width="100%" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://t.zsxq.com/Vvopc">
-    <img src="https://img.shields.io/badge/知识星球（主推）-蝎子莱莱爱打怪·AI与IM学习-10B981?style=for-the-badge&logo=bookstack&logoColor=white" alt="知识星球" />
+    <img src="https://img.shields.io/badge/知识星球（主推）-AI与IM学习-0F766E?style=flat-square&logo=bookstack&logoColor=white" alt="知识星球" />
   </a>
   <a href="https://juejin.cn/user/1239904847403927/posts">
-    <img src="https://img.shields.io/badge/稀土掘金-蝎子莱莱爱打怪-1E80FF?style=for-the-badge&logo=juejin&logoColor=white" alt="稀土掘金" />
+    <img src="https://img.shields.io/badge/稀土掘金-蝎子莱莱爱打怪-334155?style=flat-square&logo=juejin&logoColor=white" alt="稀土掘金" />
   </a>
   <a href="https://x.com/xzlladg_isme">
-    <img src="https://img.shields.io/badge/X-@xzlladg__isme-0F172A?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+    <img src="https://img.shields.io/badge/X-@xzlladg__isme-1C1917?style=flat-square&logo=x&logoColor=white" alt="X" />
   </a>
   <a href="https://t.me/xzlladg_isme">
-    <img src="https://img.shields.io/badge/Telegram-@xzlladg__isme-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+    <img src="https://img.shields.io/badge/Telegram-@xzlladg__isme-2F6F8F?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
   <a href="mailto:h163361631@163.com">
-    <img src="https://img.shields.io/badge/Email-h163361631@163.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-h163361631@163.com-B83B1E?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://gitee.com/xzll-gitee">
-    <img src="https://img.shields.io/badge/Gitee-xzll--gitee-C71D23?style=for-the-badge&logo=gitee&logoColor=white" alt="Gitee" />
+    <img src="https://img.shields.io/badge/Gitee-xzll--gitee-78350F?style=flat-square&logo=gitee&logoColor=white" alt="Gitee" />
   </a>
 </p>
 
